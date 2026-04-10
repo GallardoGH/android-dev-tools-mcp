@@ -1,0 +1,55 @@
+{
+  "name": "android-dev-tools-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Android development: ADB device control, Compose/Material3 design audits, WorkManager tracing, visual diff, Figma token extraction, and Gradle task execution",
+  "main": "dist/index.js",
+  "bin": {
+    "android-dev-tools-mcp": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "android",
+    "adb",
+    "jetpack-compose",
+    "material3",
+    "workmanager",
+    "gradle",
+    "figma",
+    "visual-diff",
+    "design-audit"
+  ],
+  "author": "a_gallardo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GallardoGH/android-dev-tools-mcp"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "pixelmatch": "^6.0.0",
+    "pngjs": "^7.0.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  }
+}
+
